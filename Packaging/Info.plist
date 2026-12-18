@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key><string>en</string>
+	<key>CFBundleExecutable</key><string>StudioTools</string>
+	<key>CFBundleIdentifier</key><string>local.StudioTools</string>
+	<key>CFBundleName</key><string>StudioTools</string>
+	<key>CFBundleDisplayName</key><string>StudioTools</string>
+	<key>CFBundleIconFile</key><string>StudioTools.icns</string>
+	<key>CFBundlePackageType</key><string>APPL</string>
+	<key>CFBundleShortVersionString</key><string>0.11</string>
+	<key>CFBundleVersion</key><string>17</string>
+	<key>NSMicrophoneUsageDescription</key><string>StudioTools listens for short speaker sweeps when you measure timing. It processes audio locally and saves no recordings.</string>
+	<key>LSMinimumSystemVersion</key><string>14.0</string>
+	<key>LSUIElement</key><true/>
+	<key>NSAudioCaptureUsageDescription</key><string>StudioTools copies the left channel of what you play to both speakers of your left screen and the right channel to both speakers of your right screen. It doesn't record or save any audio.</string>
+	<key>NSHighResolutionCapable</key><true/>
+	<key>NSHumanReadableCopyright</key><string>Local build for personal use.</string>
+</dict>
+</plist>
